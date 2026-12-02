@@ -7,6 +7,7 @@ namespace Narsil\Demo\Database\Seeders\ContentElements;
 #region USE
 
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Arr;
 use Narsil\Base\Models\Storages\Asset;
 use Narsil\Cms\Database\Seeders\Blocks\HeadlineBlockSeeder;
 use Narsil\Cms\Database\Seeders\Blocks\LayoutBlockSeeder;
@@ -28,7 +29,7 @@ final class TextMediaContentSeeder extends Seeder
     {
         $asset = new ContentElementAssetSeeder()->run();
         $block = new DefaultTextMediaBlockSeeder()->run();
-        $text = '<p>' . implode('</p><p>', fake()->paragraphs(6)) . '</p>';
+        $text = '<p>' . Arr::join(fake()->paragraphs(6), '</p><p>') . '</p>';
 
         $nodes = [];
 

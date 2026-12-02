@@ -1,26 +1,34 @@
 {
-    "$schema": "https://getcomposer.org/schema.json",
-    "name": "narsil/demo",
-    "type": "library",
-    "description": "Demo content and example pages for Narsil CMS",
-    "license": "proprietary",
-    "require": {
-        "fakerphp/faker": "^1.24",
-        "narsil/cms": "dev-main",
-        "narsil/cms-form": "dev-main"
-    },
-    "autoload": {
-        "psr-4": {
-            "Narsil\\Demo\\": "src/"
-        }
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Narsil\\Demo\\ServiceProvider"
-            ]
-        }
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "narsil/demo",
+  "type": "library",
+  "keywords": [
+    "alpine",
+    "blade",
+    "laravel",
+    "livewire",
+    "tailwind"
+  ],
+  "license": "proprietary",
+  "require": {
+    "fakerphp/faker": "^1.24",
+    "narsil/base": "dev-main",
+    "narsil/cms": "dev-main",
+    "narsil/cms-form": "dev-main",
+    "narsil/pim": "dev-main"
+  },
+  "autoload": {
+    "psr-4": {
+      "Narsil\\Demo\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Narsil\\Demo\\ServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
 }

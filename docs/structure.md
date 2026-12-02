@@ -5,10 +5,12 @@
 ├── docs/  # Documentation
 │   └── commands/  # Command documentation
 ├── resources/  # Resources
-│   └── images/  # Sample images
+│   ├── images/  # Sample images
+│   └── views/  # Demo-owned Products catalogue listing markup
 └── src/  # PHP source
     ├── Console/  # Console files
     │   └── Commands/  # Console Commands
-    └── Database/  # Database files
-        └── Seeders/  # Database seeders
+    ├── Database/  # Database files
+    │   └── Seeders/  # CMS templates, PIM tables and attribute groups, blocks, entities, and pages
+    └── View/  # Demo-owned product listing component
 ```

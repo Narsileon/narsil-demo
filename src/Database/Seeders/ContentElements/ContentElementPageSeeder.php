@@ -6,6 +6,7 @@ namespace Narsil\Demo\Database\Seeders\ContentElements;
 
 #region USE
 
+use Illuminate\Support\Arr;
 use Narsil\Cms\Database\Seeders\PageSeeder;
 use Narsil\Cms\Enums\SEO\RobotsEnum;
 use Narsil\Cms\Models\Collections\Template;
@@ -112,7 +113,7 @@ final class ContentElementPageSeeder extends PageSeeder
      */
     private function normalizeNodes(array $content): array
     {
-        if (array_is_list($content))
+        if (Arr::isList($content))
         {
             $nodes = $content;
         }

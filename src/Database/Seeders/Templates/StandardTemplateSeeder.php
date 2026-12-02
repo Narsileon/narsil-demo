@@ -22,6 +22,7 @@ use Narsil\Cms\Models\Collections\Field;
 use Narsil\Cms\Models\Collections\Template;
 use Narsil\Cms\Models\Collections\TemplateTab;
 use Narsil\Cms\Models\Collections\TemplateTabElement;
+use Narsil\Demo\Database\Seeders\Blocks\ProductListingBlockSeeder;
 
 #endregion
 
@@ -129,6 +130,7 @@ final class StandardTemplateSeeder extends Seeder
     {
         return collect([
             new AccordionBlockSeeder()->run(),
+            new ProductListingBlockSeeder()->run(),
             new CallToActionBlockSeeder()->run(),
             new HeroHeaderBlockSeeder()->run(),
             new HeadlineBlockSeeder()->run(),

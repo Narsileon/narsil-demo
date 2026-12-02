@@ -6,6 +6,7 @@ namespace Narsil\Demo\Database\Seeders\Pages;
 
 #region USE
 
+use Illuminate\Support\Arr;
 use Narsil\Base\Enums\LocaleEnum;
 use Narsil\Cms\Database\Seeders\PageSeeder;
 use Narsil\Cms\Models\Collections\Template;
@@ -48,7 +49,7 @@ final class PrivacyNoticePageSeeder extends PageSeeder
         return [
             StandardTemplateSeeder::CONTENT => (new TextContentSeeder())->run(
                 level: 'h1',
-                text: '<p>' . implode('</p><p>', fake()->paragraphs(10)) . '</p>',
+                text: '<p>' . Arr::join(fake()->paragraphs(10), '</p><p>') . '</p>',
                 title: $this->attributes()[Page::TITLE],
             ),
         ];
